@@ -1,0 +1,73 @@
+method,train_seed,scenario,job_class,rejection_rate,arrivals
+Shortest time,-1,normal,small,0.0,9123
+Shortest time,-1,normal,large,0.0,3911
+Shortest time,-1,high_load,small,0.005372945638432364,12656
+Shortest time,-1,high_load,large,0.019170506912442396,5425
+Shortest time,-1,changed_mix,small,0.0,5285
+Shortest time,-1,changed_mix,large,0.0001290489095367144,7749
+Immediate reward,-1,normal,small,0.0,9123
+Immediate reward,-1,normal,large,0.0,3911
+Immediate reward,-1,high_load,small,0.005768015170670038,12656
+Immediate reward,-1,high_load,large,0.01824884792626728,5425
+Immediate reward,-1,changed_mix,small,0.0,5285
+Immediate reward,-1,changed_mix,large,0.0001290489095367144,7749
+Q-learning,11,normal,small,0.0036172311739559354,9123
+Q-learning,11,normal,large,0.02301201738685758,3911
+Q-learning,11,high_load,small,0.03650442477876106,12656
+Q-learning,11,high_load,large,0.12755760368663593,5425
+Q-learning,11,changed_mix,small,0.000946073793755913,5285
+Q-learning,11,changed_mix,large,0.05471673764356691,7749
+Q-learning,12,normal,small,0.00010961306587745259,9123
+Q-learning,12,normal,large,0.01764254666325748,3911
+Q-learning,12,high_load,small,0.01943742098609355,12656
+Q-learning,12,high_load,large,0.09751152073732719,5425
+Q-learning,12,changed_mix,small,0.0,5285
+Q-learning,12,changed_mix,large,0.049554781262098335,7749
+Q-learning,13,normal,small,0.0020826482516715992,9123
+Q-learning,13,normal,large,0.019432370237790847,3911
+Q-learning,13,high_load,small,0.04282553729456384,12656
+Q-learning,13,high_load,large,0.11576036866359447,5425
+Q-learning,13,changed_mix,small,0.0001892147587511826,5285
+Q-learning,13,changed_mix,large,0.054458639824493484,7749
+Q-learning,14,normal,small,0.0,9123
+Q-learning,14,normal,large,0.012017386857581181,3911
+Q-learning,14,high_load,small,0.015328697850821745,12656
+Q-learning,14,high_load,large,0.09382488479262673,5425
+Q-learning,14,changed_mix,small,0.0,5285
+Q-learning,14,changed_mix,large,0.052393857271906055,7749
+Q-learning,15,normal,small,0.007124849282034418,9123
+Q-learning,15,normal,large,0.009460496036819227,3911
+Q-learning,15,high_load,small,0.06415929203539823,12656
+Q-learning,15,high_load,large,0.03152073732718894,5425
+Q-learning,15,changed_mix,small,0.00510879848628193,5285
+Q-learning,15,changed_mix,large,0.05355529745773648,7749
+Double DQN,11,normal,small,0.0,9123
+Double DQN,11,normal,large,0.0,3911
+Double DQN,11,high_load,small,0.0014222503160556258,12656
+Double DQN,11,high_load,large,0.0,5425
+Double DQN,11,changed_mix,small,0.0,5285
+Double DQN,11,changed_mix,large,0.0001290489095367144,7749
+Double DQN,12,normal,small,0.0,9123
+Double DQN,12,normal,large,0.0,3911
+Double DQN,12,high_load,small,0.0014222503160556258,12656
+Double DQN,12,high_load,large,0.0,5425
+Double DQN,12,changed_mix,small,0.0,5285
+Double DQN,12,changed_mix,large,0.0032262227384178602,7749
+Double DQN,13,normal,small,0.0,9123
+Double DQN,13,normal,large,0.0,3911
+Double DQN,13,high_load,small,0.0030025284450063213,12656
+Double DQN,13,high_load,large,0.005898617511520737,5425
+Double DQN,13,changed_mix,small,0.0,5285
+Double DQN,13,changed_mix,large,0.006581494386372435,7749
+Double DQN,14,normal,small,0.0,9123
+Double DQN,14,normal,large,0.0,3911
+Double DQN,14,high_load,small,0.002370417193426043,12656
+Double DQN,14,high_load,large,0.0,5425
+Double DQN,14,changed_mix,small,0.0,5285
+Double DQN,14,changed_mix,large,0.002839076009807717,7749
+Double DQN,15,normal,small,0.0,9123
+Double DQN,15,normal,large,0.0,3911
+Double DQN,15,high_load,small,0.0007111251580278129,12656
+Double DQN,15,high_load,large,0.003870967741935484,5425
+Double DQN,15,changed_mix,small,0.0,5285
+Double DQN,15,changed_mix,large,0.0006452445476835721,7749

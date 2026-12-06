@@ -1,0 +1,25 @@
+method,scenario,job_class,rejection_rate
+Double DQN,changed_mix,large,0.0026842173183636597
+Double DQN,changed_mix,small,0.0
+Double DQN,high_load,large,0.0019539170506912445
+Double DQN,high_load,small,0.0017857142857142857
+Double DQN,normal,large,0.0
+Double DQN,normal,small,0.0
+Immediate reward,changed_mix,large,0.0001290489095367144
+Immediate reward,changed_mix,small,0.0
+Immediate reward,high_load,large,0.01824884792626728
+Immediate reward,high_load,small,0.005768015170670038
+Immediate reward,normal,large,0.0
+Immediate reward,normal,small,0.0
+Q-learning,changed_mix,large,0.05293586269196025
+Q-learning,changed_mix,small,0.001248817407757805
+Q-learning,high_load,large,0.09323502304147466
+Q-learning,high_load,small,0.03565107458912768
+Q-learning,normal,large,0.016312963436461263
+Q-learning,normal,small,0.002586868354707881
+Shortest time,changed_mix,large,0.0001290489095367144
+Shortest time,changed_mix,small,0.0
+Shortest time,high_load,large,0.019170506912442396
+Shortest time,high_load,small,0.005372945638432364
+Shortest time,normal,large,0.0
+Shortest time,normal,small,0.0

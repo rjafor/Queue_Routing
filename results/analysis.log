@@ -1,0 +1,35 @@
+   scenario           method   reward  reward_sd  mean_latency  p95_latency  rejection  cpu_util  acc_util
+     normal    Shortest time 1.240250        NaN      2.683217       4.1000   0.000000   0.77375   0.60780
+     normal Immediate reward 1.207082        NaN      2.902160       4.4500   0.000000   0.82395   0.54030
+     normal       Q-learning 1.230214   0.006900      2.608995       4.0000   0.006681   0.74879   0.62463
+     normal       Double DQN 1.235597   0.010777      2.658229       4.0385   0.000000   0.72567   0.66913
+  high_load    Shortest time 0.306280        NaN      7.166635      11.2500   0.009443   0.99045   0.98760
+  high_load Immediate reward 0.250521        NaN      7.451374      11.6500   0.009452   0.99525   0.97910
+  high_load       Q-learning 0.965554   0.020824      3.158530       4.6900   0.052864   0.92855   0.92570
+  high_load       Double DQN 0.822946   0.024082      4.666838       7.9640   0.001817   0.96679   0.97850
+changed_mix    Shortest time 1.080403        NaN      3.193945       6.1500   0.000078   0.59055   0.80630
+changed_mix Immediate reward 1.082450        NaN      3.213728       6.1500   0.000078   0.65750   0.77755
+changed_mix       Q-learning 1.066539   0.015316      2.744861       4.8215   0.031897   0.48932   0.79018
+changed_mix       Double DQN 1.048980   0.017953      3.290465       7.2400   0.001578   0.48619   0.83678
+
+PAIRED
+   scenario     method   best_heuristic     delta    ci_low   ci_high  rejection_delta_pp
+     normal Q-learning    Shortest time -0.010036 -0.018604 -0.001468            0.668139
+     normal Double DQN    Shortest time -0.004653 -0.018035  0.008729            0.000000
+  high_load Q-learning    Shortest time  0.659274  0.633418  0.685130            4.342062
+  high_load Double DQN    Shortest time  0.516666  0.486763  0.546568           -0.762577
+changed_mix Q-learning Immediate reward -0.015910 -0.034928  0.003107            3.181829
+changed_mix Double DQN Immediate reward -0.033470 -0.055762 -0.011178            0.149933
+
+PLATEAUS
+    method  seed  first_three_checkpoint_start  final_three_within  final_reward  elapsed_seconds
+Double DQN    11                         10000                True      1.239433        30.318464
+Double DQN    12                         10000                True      1.239502        31.159644
+Double DQN    13                         10000                True      1.239502        30.122853
+Double DQN    14                         10000                True      1.248128        30.181167
+Double DQN    15                         10000                True      1.218716        26.256223
+Q-learning    11                         40000                True      1.228474         1.335623
+Q-learning    12                         40000                True      1.233701         1.321265
+Q-learning    13                         40000                True      1.228853         1.917710
+Q-learning    14                         20000                True      1.239670         1.298431
+Q-learning    15                         10000                True      1.220564         1.481093

@@ -1,0 +1,69 @@
+{
+  "steps": 100000,
+  "train_seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "validation_seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004
+  ],
+  "test_seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019
+  ],
+  "scenarios": {
+    "normal": [
+      0.65,
+      0.7
+    ],
+    "high_load": [
+      0.9,
+      0.7
+    ],
+    "changed_mix": [
+      0.65,
+      0.4
+    ]
+  },
+  "horizon": 1000,
+  "gamma": 0.95,
+  "epsilon_decay": 80000,
+  "tabular_lr": 0.1,
+  "ddqn_lr": 0.001,
+  "replay": 20000,
+  "batch": 64,
+  "warmup": 1000,
+  "target_sync": 1000,
+  "train_every": 4,
+  "pilot_seed": 10,
+  "pilot_steps": 10000,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "native_gym": false
+}

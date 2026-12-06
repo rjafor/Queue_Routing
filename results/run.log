@@ -1,0 +1,13 @@
+PASS: FIFO, capacity, rejection, no-op, reward, features, masked policy
+Q-learning 10 steps 10000 seconds 0.2 validation 1.1041
+Double DQN 10 steps 10000 seconds 3.1 validation 1.2482
+Q-learning 12 steps 100000 seconds 1.4 validation 1.2337
+Q-learning 11 steps 100000 seconds 1.4 validation 1.2285
+Q-learning 13 steps 100000 seconds 2.0 validation 1.2289
+Q-learning 14 steps 100000 seconds 1.4 validation 1.2397
+Double DQN 11 steps 100000 seconds 30.4 validation 1.2394
+Double DQN 12 steps 100000 seconds 31.2 validation 1.2395
+Double DQN 13 steps 100000 seconds 30.2 validation 1.2395
+Q-learning 15 steps 100000 seconds 1.6 validation 1.2206
+Double DQN 14 steps 100000 seconds 30.3 validation 1.2481
+Double DQN 15 steps 100000 seconds 26.3 validation 1.2187
